@@ -312,12 +312,16 @@ increment. The default approval sequence is:
 1. The executor prepares a concrete design from the actual code: rule owners,
    interfaces, mechanism and rationale, checks, dependencies, and recovery limits.
 2. You approve that plan at **Gate 2** before implementation.
-3. The executor implements and verifies the authorized work, then reconciles
-   three independent implementation reviews covering the same scopes above.
-4. You approve the verified result at **Gate 3**.
-5. When Git applies and commits are authorized, the executor checkpoints the
-   accepted increment and records its revision, or reuses an existing matching
-   commit. Pushes and MRs require their own applicable authorization.
+3. The executor completes the checks due before publication, resolves material
+   findings from the three required local reviews, and verifies the candidate. If the route uses a commit, compare its actual
+   contents with the reviewed work.
+4. If the target and your grants permit the ready MR, any necessary push and their automatic
+   effects, the executor opens it. Independent local checks, CI and expected
+   hosted review can then run together within available capacity.
+5. At **Gate 3**, you approve the final comparison after its required local and
+   hosted evidence is complete. The executor records the matching commit or
+   creates an authorized checkpoint. A target requiring approval before commit
+   or publication keeps that order. Local-only work follows its permitted route.
 6. The planner reconciles that result and identifies the next eligible step.
 
 The [concrete-design policy](../skills/incremental-plan/references/gates-and-reviews.md#concrete-implementation-design)
