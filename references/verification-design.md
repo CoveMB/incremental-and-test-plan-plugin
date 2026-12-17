@@ -62,9 +62,7 @@ For a reported bug, unexpected failure or unexplained mismatch during authorized
 3. State a specific hypothesis and its evidence, then use the smallest discriminating experiment before layering fixes. Compare the result with the prediction; retain uncertainty or mixed causes. If unsuccessful remedies share an unverified premise, test that premise before relying on it again. Repeated failures warrant reassessment, not an automatic architecture verdict or redesign.
 4. Apply the smallest adequate correction at the owning source within scope, using [test-driven implementation](#test-driven-implementation) or its justified alternate verification. Verify the original failure and relevant regressions; never weaken an assertion merely to pass. Contract changes and missing permissions retain their existing decision stops.
 
-Return concise actual hypothesis/experiment/result, correction and verification evidence, candidate correspondence and remaining limits in existing progress/evidence fields. Preserve work, applicable proof and the existing [correction sequence](../skills/incremental-plan/references/gates-and-reviews.md#bounded-correction-sequences); changing tools or resuming does not reset it. Evidence-only diagnosis and expected TDD add no new counter; substantive repair remains subject to the existing allowance. An unresolved required failure remains pending even if optional tooling is unavailable.
-
-This procedure is usable without Superpowers. The [optional debugging policy](../skills/incremental-plan/references/gates-and-reviews.md#optional-superpowers-debugging) selects a compatible aid; neither route authorizes denied diagnostics, destructive restarts or invented historical evidence.
+Return concise actual hypothesis/experiment/result, correction and verification evidence, candidate correspondence and remaining limits in existing progress/evidence fields. Preserve work, applicable proof and the existing [correction sequence](../skills/incremental-plan/references/gates-and-reviews.md#bounded-correction-sequences); changing tools or resuming does not reset it. Evidence-only diagnosis and expected TDD add no new counter; substantive repair remains subject to the existing allowance. Keep unresolved required failures pending.
 
 ## Test-driven implementation
 
@@ -77,8 +75,6 @@ For testable new or changed application behavior and bug fixes, use TDD by defau
 For behavior-preserving refactoring, establish adequate passing coverage first and add characterization checks where needed; no artificial failing test is required for unchanged behavior. Documentation/metadata, exploratory and visual work use appropriate static, experimental or human evidence where test-first is unsuitable. Record a material exception's reason, alternative checks and remaining limits in existing acceptance/evidence fields. A missing test prerequisite remains a real preparation/evidence gap, not an automatic exception. Preserve stricter source/target requirements and direct scoped decisions about TDD.
 
 Return concise actual RED/GREEN commands, relevant outcomes, intended failure and candidate correspondence, or the justified alternate verification route. Proposed tests and retrospective descriptions are not observed test-first evidence. On resumption or when code already exists, preserve the work and applicable proof, disclose missing historical RED evidence and verify the remaining behavior without deleting or rebuilding completed work to manufacture a sequence. Never weaken an assertion merely to obtain GREEN; use the mismatch assessment above.
-
-This baseline applies with or without Superpowers. The [optional selection policy](../skills/incremental-plan/references/gates-and-reviews.md#optional-superpowers-tdd) chooses a compatible execution aid; it does not change required verification or grant execution authority.
 
 ## Conditional checks and metric limits
 

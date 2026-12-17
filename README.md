@@ -157,18 +157,11 @@ The [review and handoff guide](docs/usage.md#review-the-plan-and-hand-it-off)
 explains the approval sequence, optional review tools, and preapproved
 orchestration.
 
-Implementation handoffs default to test-first development for testable behavior
-changes, with proportionate alternatives for other work. They prefer a compatible,
-permitted Superpowers TDD skill when the executor can use it. **Superpowers is
-optional:** every handoff carries the local procedure, so its absence does not
-block implementation or weaken required verification. See [TDD and optional
-Superpowers](docs/usage.md#tdd-and-optional-superpowers).
-
-For bugs and unexpected failures, handoffs also carry a [portable debugging
-procedure](docs/usage.md#debugging-and-optional-superpowers). The executor prefers
-a compatible, permitted Superpowers debugging skill when available and otherwise
-continues with that procedure. Debugging and TDD availability are independent;
-missing optional tools never erase real permission or verification blockers.
+Implementation handoffs default to [test-driven development](docs/usage.md#test-driven-development)
+for testable behavior changes, with proportionate alternatives for other work.
+They also include [portable debugging](docs/usage.md#portable-debugging) for
+reported bugs, unexpected failures and unexplained mismatches. Both procedures
+come with instructions and evidence requirements in the handoff.
 
 ## Help and further reading
 

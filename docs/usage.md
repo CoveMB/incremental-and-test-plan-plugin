@@ -424,58 +424,34 @@ fallback rules permit; required tools, reviews and permissions still apply.
 See the shared [artifact ownership](../skills/incremental-plan/references/gates-and-reviews.md#owners-and-authority)
 and [continuity rules](../skills/incremental-plan/references/gates-and-reviews.md#execution-discipline-carried-by-a-handoff).
 
-### TDD and optional Superpowers
+### Test-driven development
 
 For testable new or changed behavior and bug fixes, implementation handoffs default
-to TDD: observe a meaningful failing test, implement the smallest coherent passing
+to TDD. Observe a meaningful failing test, implement the smallest coherent passing
 change, then refactor with checks green. Tests stay with their feature increment.
-Refactoring that preserves behavior starts with adequate passing coverage;
-documentation, metadata, exploration and visual work use appropriate alternatives
+Refactoring that preserves behavior starts with adequate passing coverage.
+Documentation, metadata, exploration and visual work use appropriate alternatives
 where test-first is unsuitable. Record the reason and evidence for material
 exceptions, preserving stricter project requirements.
 
-The executor prefers the Superpowers TDD skill when its own host exposes a
-compatible, accessible and permitted version. This selects that skill, not the
-whole Superpowers execution workflow. If it is unavailable, excluded or unsuitable,
-the executor follows the same self-contained procedure in the handoff and records
-why. No installation or extra approval is needed just to satisfy this optional
-choice. To use the local procedure, say: `Do not use Superpowers for this work.`
-That excludes the tool, not TDD itself.
+Preserve existing work and accepted history. Disclose gaps in historical test-first
+evidence and verify remaining work on the current candidate. Resolve failed required
+tests, missing evidence and any controlling requirement for a named tool with no
+permitted substitute. Follow the [TDD procedure](../references/verification-design.md#test-driven-implementation)
+in the handoff during authorized execution.
 
-Existing work and accepted history are preserved; missing historical test-first
-evidence is disclosed rather than recreated by deleting code. Missing Superpowers
-does not block ordinary implementation. Failed required tests, missing evidence
-or an explicit source requirement for a named tool with no substitute still need
-resolution. Planning invokes no implementation skill and provides no execution
-permission. See the [TDD baseline](../references/verification-design.md#test-driven-implementation)
-and [optional selection policy](../skills/incremental-plan/references/gates-and-reviews.md#optional-superpowers-tdd).
-
-### Debugging and optional Superpowers
+### Portable debugging
 
 For a reported bug, unexpected failure or unexplained mismatch, the executor
-preserves the failure evidence, investigates the affected boundary and tests an
-evidence-supported explanation before correcting it. An expected failing TDD test
-for the intended missing behavior does not itself start a separate investigation.
-Intermittent failures and uncertain causes stay explicit; diagnostics must respect
-privacy and existing permissions.
+preserves the failure evidence, traces the affected boundary and tests an
+evidence-supported explanation before correcting it. An intended failing test
+continues through the ordinary TDD procedure. Keep intermittent failures and
+uncertain causes explicit. Use permitted diagnostics that protect private data.
 
-The executor prefers a compatible, accessible and permitted Superpowers
-`systematic-debugging` skill when its own host exposes it. If unavailable,
-excluded, incompatible or missing needed resources, it follows the complete
-portable procedure in the handoff and records why. No installation or extra
-approval is needed solely to obtain the optional skill. Debugging and TDD skills
-are selected independently; neither requires the other plugin skill to be present.
-The handoff supplies both portable procedures. `Do not use Superpowers for this
-work.` selects those local procedures without excluding debugging or TDD.
-
-Tool selection grants no additional workflow, diagnostic, Git or external-action
-permissions. After a partial failure or interruption, preserve actual work,
-evidence and correction counts. Missing optional tools do not block ordinary
-authorized work; denied diagnostics, failed required checks, missing evidence,
-material decisions and explicit mandatory-tool/no-substitute conflicts still need
-resolution. Planning supplies instructions, not product execution. See the
-[debugging baseline](../references/verification-design.md#portable-debugging) and
-[optional debugging policy](../skills/incremental-plan/references/gates-and-reviews.md#optional-superpowers-debugging).
+After an interruption, preserve completed work, applicable evidence and used
+correction attempts. Resolve denied diagnostic actions, failed required checks,
+missing evidence, material decisions and controlling tool requirements before
+dependent work. The handoff carries the [debugging procedure](../references/verification-design.md#portable-debugging).
 
 ### Optional review tools
 
